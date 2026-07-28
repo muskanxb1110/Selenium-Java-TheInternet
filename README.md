@@ -1,27 +1,31 @@
-# Java Selenium Practice
+# Selenium-Java-TheInternet
 
-Starter project for learning Selenium WebDriver with Java, Maven, and JUnit 5.
+Selenium WebDriver test automation for the-internet.herokuapp.com, built with Java, Maven, and JUnit 5.
 
 ## Prerequisites
 
-- Java 17 or newer
-- Maven, either installed globally or downloaded under `.tools/`
+- Java 25
+- Maven (installed globally, or use the wrapper: see below)
 - Google Chrome
+
+## Setup
+
+Clone the repo. No local Maven install required, the Maven Wrapper handles it.
 
 ## Run Tests
 
 ```bash
-.tools/apache-maven-3.9.16/bin/mvn test
+./mvnw test
 ```
 
-If you install Maven globally later, `mvn test` will work too.
+WebDriverManager handles downloading the correct ChromeDriver version automatically, no manual driver setup needed.
 
-The first test runs Chrome in headless mode, opens Selenium's demo web form, and verifies the page title.
+Tests run Chrome in headless mode by default.
 
 ## Project Layout
 
 ```text
-src/test/java/com/example/selenium/
+src/test/java/com/example/theinternet/
 ```
 
-Add new browser tests under this package as you practice locators, actions, waits, and assertions.
+Each test class targets a specific interactive page on the-internet.herokuapp.com (dynamic waits, JavaScript alerts, iframes, file upload, dropdowns, checkboxes).
