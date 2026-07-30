@@ -1,13 +1,13 @@
 package com.example.theinternet.tests;
 
-import com.example.theinternet.pages.${name}Page;
+import com.example.theinternet.pages.ABTestingPage;
 import org.junit.jupiter.api.Test;
 
-public class ${name}Test extends BaseTest {
+public class ABTestingTest extends BaseTest {
     
     @Test
-    public void test${name}() {
-        ${name}Page page = new ${name}Page(driver);
+    public void testABTesting() {
+        ABTestingPage page = new ABTestingPage(driver);
         // Test logic will go here
     }
 }

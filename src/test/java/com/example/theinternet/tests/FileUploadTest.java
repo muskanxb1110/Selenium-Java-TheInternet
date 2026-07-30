@@ -1,13 +1,13 @@
 package com.example.theinternet.tests;
 
-import com.example.theinternet.pages.${name}Page;
+import com.example.theinternet.pages.FileUploadPage;
 import org.junit.jupiter.api.Test;
 
-public class ${name}Test extends BaseTest {
+public class FileUploadTest extends BaseTest {
     
     @Test
-    public void test${name}() {
-        ${name}Page page = new ${name}Page(driver);
+    public void testFileUpload() {
+        FileUploadPage page = new FileUploadPage(driver);
         // Test logic will go here
     }
 }

@@ -1,13 +1,13 @@
 package com.example.theinternet.tests;
 
-import com.example.theinternet.pages.${name}Page;
+import com.example.theinternet.pages.FramesPage;
 import org.junit.jupiter.api.Test;
 
-public class ${name}Test extends BaseTest {
+public class FramesTest extends BaseTest {
     
     @Test
-    public void test${name}() {
-        ${name}Page page = new ${name}Page(driver);
+    public void testFrames() {
+        FramesPage page = new FramesPage(driver);
         // Test logic will go here
     }
 }

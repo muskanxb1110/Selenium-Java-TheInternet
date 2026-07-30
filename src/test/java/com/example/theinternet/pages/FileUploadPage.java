@@ -2,8 +2,8 @@ package com.example.theinternet.pages;
 
 import org.openqa.selenium.WebDriver;
 
-public class ${name}Page extends BasePage {
-    public ${name}Page(WebDriver driver) {
+public class FileUploadPage extends BasePage {
+    public FileUploadPage(WebDriver driver) {
         super(driver);
     }
     
