@@ -26,6 +26,11 @@ Tests run Chrome in headless mode by default.
 
 ```text
 src/test/java/com/example/theinternet/
+├── pageobjects/   → selectors
+├── pages/         → page interaction methods
+└── tests/         → test logic
 ```
 
-Each test class targets a specific interactive page on the-internet.herokuapp.com (dynamic waits, JavaScript alerts, iframes, file upload, dropdowns, checkboxes).
+## Coverage
+
+- **Checkboxes**: verifies initial checkbox states and toggling behavior
