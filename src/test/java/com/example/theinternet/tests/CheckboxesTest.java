@@ -11,6 +11,8 @@ public class CheckboxesTest extends BaseTest {
     @Test
     public void testCheckboxes() {
         CheckboxesPage page = new CheckboxesPage(driver);
+
+        // navigate to checkbox page
         page.navigateToCheckboxesPage();
 
         // verify page loaded

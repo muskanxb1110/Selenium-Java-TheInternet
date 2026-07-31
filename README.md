@@ -33,4 +33,5 @@ src/test/java/com/example/theinternet/
 
 ## Coverage
 
-- **Checkboxes**: verifies initial checkbox states and toggling behavior
+- **Checkboxes**: verifies initial checkbox states and checkbox toggling behavior
+- **Dropdown**: verifies initial dropdown state and dropdown option selection

@@ -3,6 +3,8 @@ package com.example.theinternet.pages;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.Select;
+import org.openqa.selenium.TimeoutException;
 import org.openqa.selenium.By;
 import java.time.Duration;
 
@@ -20,8 +22,27 @@ public class BasePage {
         driver.get(BASE_URL + path);
     }
 
+    public boolean isElementPresent(By locator) {
+        try {
+            wait.until(ExpectedConditions.presenceOfElementLocated(locator));
+            return true;
+        } catch (TimeoutException e) {
+            return false;
+        }
+    }
+
     protected void click(By locator) {
         wait.until(ExpectedConditions.elementToBeClickable(locator)).click();
+    }
+
+    protected void selectByVisibleText(By locator, String text) {
+        Select select = new Select(wait.until(ExpectedConditions.visibilityOfElementLocated(locator)));
+        select.selectByVisibleText(text);
+    }
+
+    protected String getSelectedOptionText(By locator) {
+        Select select = new Select(wait.until(ExpectedConditions.visibilityOfElementLocated(locator)));
+        return select.getFirstSelectedOption().getText();
     }
 
     protected void sendKeys(By locator, String text) {
