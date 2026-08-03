@@ -35,3 +35,4 @@ src/test/java/com/example/theinternet/
 
 - **Checkboxes**: verifies initial checkbox states and checkbox toggling behavior
 - **Dropdown**: verifies initial dropdown state and dropdown option selection
+- **A/B Testing**: verifies initial page load and expected page header/content are displayed

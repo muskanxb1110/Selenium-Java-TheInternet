@@ -3,11 +3,22 @@ package com.example.theinternet.tests;
 import com.example.theinternet.pages.ABTestingPage;
 import org.junit.jupiter.api.Test;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
 public class ABTestingTest extends BaseTest {
     
     @Test
     public void testABTesting() {
         ABTestingPage page = new ABTestingPage(driver);
-        // Test logic will go here
+        
+        // navigate to ab testing page
+        page.navigateToABTestingPage();
+
+        // verify page loaded successfully
+        assertEquals("A/B Test Variation 1", page.getHeadingText(), "Page heading does not match");
+
+        // verify expected page content is present
+        assertTrue(page.getBodyText().contains("Also known as split testing"), "Page body does not match");
     }
 }
