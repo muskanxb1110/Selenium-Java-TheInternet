@@ -52,4 +52,21 @@ public class BasePage {
     protected String getText(By locator) {
         return wait.until(ExpectedConditions.visibilityOfElementLocated(locator)).getText();
     }
+
+    public String getAlertText() {
+        return driver.switchTo().alert().getText();
+    }
+
+    public void acceptAlert() {
+        driver.switchTo().alert().accept();
+    }
+
+    public void dismissAlert() {
+        driver.switchTo().alert().dismiss();
+    }
+
+    public void sendTextToAlert(String text) {
+        driver.switchTo().alert().sendKeys(text);
+    }
+
 }
