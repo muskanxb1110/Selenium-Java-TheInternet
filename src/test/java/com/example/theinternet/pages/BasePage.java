@@ -2,6 +2,7 @@ package com.example.theinternet.pages;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.WebDriverWait;
+
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.TimeoutException;
@@ -67,6 +68,14 @@ public class BasePage {
 
     public void sendTextToAlert(String text) {
         driver.switchTo().alert().sendKeys(text);
+    }
+
+    public void switchToFrame(By locator) {
+        wait.until(ExpectedConditions.frameToBeAvailableAndSwitchToIt(locator));
+    }
+
+    protected void switchToDefaultContent() {
+        driver.switchTo().defaultContent();
     }
 
 }
