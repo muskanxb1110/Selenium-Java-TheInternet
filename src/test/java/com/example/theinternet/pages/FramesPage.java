@@ -17,16 +17,16 @@ public class FramesPage extends BasePage {
         return getText(FramesPageObjects.IFRAME_HEADING);
     }
 
-    public Boolean isPopUpVisible() {
-        return isElementPresent(FramesPageObjects.IFRAME_READONLYPOPUP);
+    public boolean isPopUpVisible() {
+        return isElementPresent(FramesPageObjects.IFRAME_READ_ONLY_POPUP);
     }
 
     public void closeReadOnlyPopup() {
-        click(FramesPageObjects.IFRAME_POPUPCLOSEBUTTON);
+        click(FramesPageObjects.IFRAME_POPUP_CLOSE_BUTTON);
     }
 
     public boolean isBoldButtonPresent() {
-        return isElementPresent(FramesPageObjects.IFRAME_BOLDBUTTON);
+        return isElementPresent(FramesPageObjects.IFRAME_BOLD_BUTTON);
     }
 
     public void switchToEditorFrame() {
@@ -44,4 +44,38 @@ public class FramesPage extends BasePage {
     public void switchToMainContent() {
         switchToDefaultContent();
     }
+
+    public void navigateToNestedFramesPage() {
+        navigateTo("/nested_frames");
+    }
+
+    public void switchToTopFrame() {
+        switchToFrame(FramesPageObjects.NESTED_TOP_FRAME);
+    }
+
+    public void returnToTopFrame() {
+        switchToMainContent();
+        switchToTopFrame();
+    }
+
+    public void switchToLeftFrame() {
+        switchToFrame(FramesPageObjects.NESTED_LEFT_FRAME);
+    }
+
+    public void switchToMiddleFrame() {
+        switchToFrame(FramesPageObjects.NESTED_MIDDLE_FRAME);
+    }
+
+    public void switchToRightFrame() {
+        switchToFrame(FramesPageObjects.NESTED_RIGHT_FRAME);
+    }
+
+    public void switchToBottomFrame() {
+        switchToFrame(FramesPageObjects.NESTED_BOTTOM_FRAME);
+    }
+
+    public String getFrameText() {
+        return getText(FramesPageObjects.NESTED_FRAME_BODY);
+    }
+
 }
