@@ -10,7 +10,7 @@ Selenium WebDriver test automation for the-internet.herokuapp.com, built with Ja
 
 ## Setup
 
-Clone the repo. No local Maven install required, the Maven Wrapper handles it.
+Clone the repo. Maven Wrapper is included, so a separate Maven installation is not required.
 
 ## Run Tests
 
@@ -26,16 +26,25 @@ Tests run Chrome in headless mode by default.
 
 ```text
 src/test/java/com/example/theinternet/
-├── pageobjects/   → selectors
+├── pageobjects/   → Selenium locators
 ├── pages/         → page interaction methods
 └── tests/         → test logic
 ```
 
-## Coverage
+## Framework Design
 
+This project follows the Page Object Model (POM) design pattern:
+
+- **pageobjects/** → centralized Selenium locators
+- **pages/** → reusable page interaction methods
+- **tests/** → test scenarios and assertions
+
+## Test Coverage
+
+8 automated tests covering common Selenium WebDriver scenarios:
 - **Checkboxes**: verifies initial checkbox states and checkbox toggling behavior
 - **Dropdown**: verifies initial dropdown state and dropdown option selection
-- **A/B Testing**: verifies initial page load and expected page header/content are displayed
+- **A/B Testing**: verifies page loading and validates expected page variations are displayed
 - **JavaScript Alerts**: verifies initial page load and result text for JS alert, confirm (Ok/Cancel), and prompt interactions 
-- **Frames**: verifies iFrame editor loading, popup handling, iframe content validation, and nested frame navigation
-- **File Upload**: verifies file selection, upload completion, and uploaded filename validation
+- **Frames**: verifies iframe editor loading, read-only warning handling, iframe content validation, and nested frame navigation
+- **File Upload**: verifies file selection, upload submission, and uploaded file validation
