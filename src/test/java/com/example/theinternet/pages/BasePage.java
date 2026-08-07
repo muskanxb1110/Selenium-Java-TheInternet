@@ -1,4 +1,4 @@
-package com.example.theinternet.pages;
+package com.example.theinternet.pages; 
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.WebDriverWait;

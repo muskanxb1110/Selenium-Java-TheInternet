@@ -37,4 +37,5 @@ src/test/java/com/example/theinternet/
 - **Dropdown**: verifies initial dropdown state and dropdown option selection
 - **A/B Testing**: verifies initial page load and expected page header/content are displayed
 - **JavaScript Alerts**: verifies initial page load and result text for JS alert, confirm (Ok/Cancel), and prompt interactions 
-- **Frames**: verifies iframe editor content, read-only popup handling, toolbar visibility, and nested frame navigation
+- **Frames**: verifies iFrame editor loading, popup handling, iframe content validation, and nested frame navigation
+- **File Upload**: verifies file selection, upload completion, and uploaded filename validation
