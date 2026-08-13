@@ -5,7 +5,7 @@ Selenium WebDriver test automation for the-internet.herokuapp.com, built with Ja
 ## Prerequisites
 
 - Java 25
-- Maven (installed globally, or use the wrapper: see below)
+- Maven (no separate install needed)
 - Google Chrome
 
 ## Setup
@@ -21,15 +21,6 @@ Clone the repo. Maven Wrapper is included, so a separate Maven installation is n
 WebDriverManager handles downloading the correct ChromeDriver version automatically, no manual driver setup needed.
 
 Tests run Chrome in headless mode by default.
-
-## Project Layout
-
-```text
-src/test/java/com/example/theinternet/
-├── pageobjects/   → Selenium locators
-├── pages/         → page interaction methods
-└── tests/         → test logic
-```
 
 ## Framework Design
 
